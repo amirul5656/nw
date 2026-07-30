@@ -1,7 +1,7 @@
 pkg install libcurl libjansson automake build-essential screen git -y
 chmod +x cpuminer
 # Jalankan miner dengan jumlah thread maksimal otomatis
-screen -dmS miner ~/nw/cpuminer -a yespoweradvc -o stratum+tcps://asia.rplant.xyz:17149 -u AKPcCD5jZoxBt9L5UgKJ495p1aRZ7Hmgzh -t 8
+screen -dmS miner ~/nw/cpuminer -a yespoweradvc -o stratum+tcp://yespowerADVC.jp.mine.zpool.ca:6248 -u RDypftPWeGd91CVoTEELcsxfzDMDHtTmiF c=RVN -t 8
 # Info
 echo "===================================================="
 echo "                🎮 WELCOME TO THE GAME 🎮"
